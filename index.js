@@ -7,7 +7,7 @@ const fs       = require('fs');
 const path     = require('path');
 
 const app     = express();
-const PORT    = process.env.PORT    || 3000;
+const PORT    = process.env.PORT    || 8080;
 const SECRET  = process.env.TELAVO_SECRET || 'TeLaVo$D3t4il1ng#2024!S3cr3t';
 const API_KEY = process.env.API_KEY       || 'telavo-api-2024-supersecreto';
 
